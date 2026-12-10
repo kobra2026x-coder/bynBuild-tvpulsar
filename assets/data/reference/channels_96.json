@@ -1,0 +1,770 @@
+[
+  {
+    "index": 1,
+    "chId": "91",
+    "name": "beIN Sports 1 Arabic",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-1.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-91.php"
+  },
+  {
+    "index": 2,
+    "chId": "92",
+    "name": "beIN Sports 2 Arabic",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-2.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-92.php"
+  },
+  {
+    "index": 3,
+    "chId": "93",
+    "name": "beIN Sports 3 Arabic",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-3.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-93.php"
+  },
+  {
+    "index": 4,
+    "chId": "94",
+    "name": "beIN Sports 4 Arabic",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-4.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-94.php"
+  },
+  {
+    "index": 5,
+    "chId": "95",
+    "name": "beIN Sports 5 Arabic",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-5.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-95.php"
+  },
+  {
+    "index": 6,
+    "chId": "96",
+    "name": "beIN Sports 6 Arabic",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-6.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-96.php"
+  },
+  {
+    "index": 7,
+    "chId": "97",
+    "name": "beIN Sports 7 Arabic",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-7.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-97.php"
+  },
+  {
+    "index": 8,
+    "chId": "98",
+    "name": "beIN Sports 8 Arabic",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-8.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-98.php"
+  },
+  {
+    "index": 9,
+    "chId": "99",
+    "name": "beIN Sports 9 Arabic",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-1.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-99.php"
+  },
+  {
+    "index": 10,
+    "chId": "100",
+    "name": "beIN SPORTS XTRA 1",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-xtra-us.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-100.php"
+  },
+  {
+    "index": 11,
+    "chId": "31",
+    "name": "TNT Sports 1 UK",
+    "category": "Sports",
+    "icon": "/logos/tnt-sports-1-uk.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-31.php"
+  },
+  {
+    "index": 12,
+    "chId": "32",
+    "name": "TNT Sports 2 UK",
+    "category": "Sports",
+    "icon": "/logos/tnt-sports-2-uk.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-32.php"
+  },
+  {
+    "index": 13,
+    "chId": "33",
+    "name": "TNT Sports 3 UK",
+    "category": "Sports",
+    "icon": "/logos/tnt-sports-3-uk.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-33.php"
+  },
+  {
+    "index": 14,
+    "chId": "34",
+    "name": "TNT Sports 4 UK",
+    "category": "Sports",
+    "icon": "/logos/tnt-sports-4-uk.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-34.php"
+  },
+  {
+    "index": 15,
+    "chId": "35",
+    "name": "Sky Sports Football UK",
+    "category": "Sky Sports",
+    "icon": "/logos/sky-sports-football-uk.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-35.php"
+  },
+  {
+    "index": 16,
+    "chId": "36",
+    "name": "Sky Sports+ Plus",
+    "category": "Sky Sports",
+    "icon": "/logos/sky-sports-main-event-uk.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-36.php"
+  },
+  {
+    "index": 17,
+    "chId": "37",
+    "name": "Sky Sports Action UK",
+    "category": "Sky Sports",
+    "icon": "/logos/sky-sports-action-uk.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-37.php"
+  },
+  {
+    "index": 18,
+    "chId": "38",
+    "name": "Sky Sports Main Event",
+    "category": "Sky Sports",
+    "icon": "/logos/sky-sports-main-event-uk.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-38.php"
+  },
+  {
+    "index": 19,
+    "chId": "39",
+    "name": "Fox Sports 1 USA",
+    "category": "Sports",
+    "icon": "/logos/fox-sports-1-us.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-39.php"
+  },
+  {
+    "index": 20,
+    "chId": "40",
+    "name": "Tennis Channel",
+    "category": "Sports",
+    "icon": "/logos/tennis-channel-us.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-40.php"
+  },
+  {
+    "index": 21,
+    "chId": "41",
+    "name": "EuroSport 1 Greece",
+    "category": "Sports",
+    "icon": "/logos/eurosport-1-de.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-41.php"
+  },
+  {
+    "index": 22,
+    "chId": "42",
+    "name": "EuroSport 2 Greece",
+    "category": "Sports",
+    "icon": "/logos/eurosport-2-de.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-42.php"
+  },
+  {
+    "index": 23,
+    "chId": "44",
+    "name": "ESPN USA",
+    "category": "Sports",
+    "icon": "/logos/espn-us.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-44.php"
+  },
+  {
+    "index": 24,
+    "chId": "45",
+    "name": "ESPN2 USA",
+    "category": "Sports",
+    "icon": "/logos/espn2-us.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-45.php"
+  },
+  {
+    "index": 25,
+    "chId": "46",
+    "name": "Sky Sports Tennis UK",
+    "category": "Sky Sports",
+    "icon": "/logos/sky-sports-tennis-uk.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-46.php"
+  },
+  {
+    "index": 26,
+    "chId": "47",
+    "name": "Polsat Sport Poland",
+    "category": "Sports",
+    "icon": "/logos/polsat-sport-1-pl.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-47.php"
+  },
+  {
+    "index": 27,
+    "chId": "48",
+    "name": "Canal+ Sport Poland",
+    "category": "Sports",
+    "icon": "/logos/canal-plus-sport-pl.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-48.php"
+  },
+  {
+    "index": 28,
+    "chId": "49",
+    "name": "Sport TV1 Portugal",
+    "category": "Sports",
+    "icon": "/logos/sport-tv-1-pt.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-49.php"
+  },
+  {
+    "index": 29,
+    "chId": "50",
+    "name": "Polsat Sport 2 Poland",
+    "category": "Sports",
+    "icon": "/logos/polsat-sport-2-pl.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-50.php"
+  },
+  {
+    "index": 30,
+    "chId": "51",
+    "name": "ABC USA",
+    "category": "Entertainment",
+    "icon": "/logos/abc-us.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-51.php"
+  },
+  {
+    "index": 31,
+    "chId": "52",
+    "name": "CBS USA",
+    "category": "Entertainment",
+    "icon": "/logos/cbs-us.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-52.php"
+  },
+  {
+    "index": 32,
+    "chId": "53",
+    "name": "NBC USA",
+    "category": "Entertainment",
+    "icon": "/logos/nbc-us.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-53.php"
+  },
+  {
+    "index": 33,
+    "chId": "54",
+    "name": "FOX USA",
+    "category": "Entertainment",
+    "icon": "/logos/fox-us.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-54.php"
+  },
+  {
+    "index": 34,
+    "chId": "56",
+    "name": "Supersport Football",
+    "category": "Sports",
+    "icon": "/logos/supersport-football-za.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-56.php"
+  },
+  {
+    "index": 35,
+    "chId": "57",
+    "name": "EuroSport 1 Poland",
+    "category": "Sports",
+    "icon": "/logos/eurosport-1-de.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-57.php"
+  },
+  {
+    "index": 36,
+    "chId": "58",
+    "name": "EuroSport 2 Poland",
+    "category": "Sports",
+    "icon": "/logos/eurosport-2-de.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-58.php"
+  },
+  {
+    "index": 37,
+    "chId": "60",
+    "name": "Sky Sports F1 UK",
+    "category": "Sky Sports",
+    "icon": "/logos/sky-sports-f1-uk.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-60.php"
+  },
+  {
+    "index": 38,
+    "chId": "61",
+    "name": "beIN Sports MENA English 1",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-1.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-61.php"
+  },
+  {
+    "index": 39,
+    "chId": "62",
+    "name": "beIN SPORTS 1 Turkey",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-1-tr.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-62.php"
+  },
+  {
+    "index": 40,
+    "chId": "63",
+    "name": "beIN SPORTS 2 Turkey",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-1-tr.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-63.php"
+  },
+  {
+    "index": 41,
+    "chId": "64",
+    "name": "beIN SPORTS 3 Turkey",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-1-tr.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-64.php"
+  },
+  {
+    "index": 42,
+    "chId": "65",
+    "name": "Sky Sports Cricket",
+    "category": "Sky Sports",
+    "icon": "/logos/sky-sports-cricket-uk.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-65.php"
+  },
+  {
+    "index": 43,
+    "chId": "66",
+    "name": "TUDN USA",
+    "category": "Entertainment",
+    "icon": "/logos/tudn-us.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-66.php"
+  },
+  {
+    "index": 44,
+    "chId": "67",
+    "name": "beIN SPORTS 4 Turkey",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-1-tr.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-67.php"
+  },
+  {
+    "index": 45,
+    "chId": "70",
+    "name": "Sky Sports Golf UK",
+    "category": "Sky Sports",
+    "icon": "/logos/sky-sports-golf-uk.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-70.php"
+  },
+  {
+    "index": 46,
+    "chId": "71",
+    "name": "Eleven Sports 1 Poland",
+    "category": "Sports",
+    "icon": "/logos/eleven-pro-league-1-be.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-71.php"
+  },
+  {
+    "index": 47,
+    "chId": "72",
+    "name": "Eleven Sports 2 Poland",
+    "category": "Sports",
+    "icon": "/logos/eleven-pro-league-2-be.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-72.php"
+  },
+  {
+    "index": 48,
+    "chId": "73",
+    "name": "Canal+ Sport 2 Poland",
+    "category": "Sports",
+    "icon": "/logos/canal-plus-sport-2-pl.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-73.php"
+  },
+  {
+    "index": 49,
+    "chId": "74",
+    "name": "Sport TV2 Portugal",
+    "category": "Sports",
+    "icon": "/logos/sport-tv-2-pt.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-74.php"
+  },
+  {
+    "index": 50,
+    "chId": "75",
+    "name": "Canal+ Sport 5 Poland",
+    "category": "Sports",
+    "icon": "/logos/canal-plus-sport-5-pl.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-75.php"
+  },
+  {
+    "index": 51,
+    "chId": "78",
+    "name": "SporTV Brasil",
+    "category": "Sports",
+    "icon": "/logos/sportv-br.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-78.php"
+  },
+  {
+    "index": 52,
+    "chId": "79",
+    "name": "SporTV2 Brasil",
+    "category": "Sports",
+    "icon": "/logos/sportv-br.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-79.php"
+  },
+  {
+    "index": 53,
+    "chId": "80",
+    "name": "SporTV3 Brasil",
+    "category": "Sports",
+    "icon": "/logos/sportv-br.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-80.php"
+  },
+  {
+    "index": 54,
+    "chId": "81",
+    "name": "ESPN Brasil",
+    "category": "Sports",
+    "icon": "/logos/espn-us.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-81.php"
+  },
+  {
+    "index": 55,
+    "chId": "82",
+    "name": "ESPN2 Brasil",
+    "category": "Sports",
+    "icon": "/logos/espn2-us.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-82.php"
+  },
+  {
+    "index": 56,
+    "chId": "83",
+    "name": "ESPN3 Brasil",
+    "category": "Sports",
+    "icon": "/logos/espn-us.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-83.php"
+  },
+  {
+    "index": 57,
+    "chId": "84",
+    "name": "Movistar Laliga",
+    "category": "Sports",
+    "icon": "/logos/laliga-movistar.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-84.php"
+  },
+  {
+    "index": 58,
+    "chId": "85",
+    "name": "ESPN4 Brasil",
+    "category": "Sports",
+    "icon": "/logos/espn-us.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-85.php"
+  },
+  {
+    "index": 59,
+    "chId": "87",
+    "name": "TNT Brasil",
+    "category": "Entertainment",
+    "icon": "/logos/tnt-br.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-87.php"
+  },
+  {
+    "index": 60,
+    "chId": "88",
+    "name": "Premier Brasil",
+    "category": "Sports",
+    "icon": "/logos/premiere-br.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-88.php"
+  },
+  {
+    "index": 61,
+    "chId": "90",
+    "name": "beIN Sports MENA English 2",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-2.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-90.php"
+  },
+  {
+    "index": 62,
+    "chId": "781",
+    "name": "Alkass One",
+    "category": "Al Kass",
+    "icon": "/logos/alkass.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-781.php"
+  },
+  {
+    "index": 63,
+    "chId": "782",
+    "name": "Alkass Two",
+    "category": "Al Kass",
+    "icon": "/logos/alkass.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-782.php"
+  },
+  {
+    "index": 64,
+    "chId": "783",
+    "name": "Alkass Three",
+    "category": "Al Kass",
+    "icon": "/logos/alkass.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-783.php"
+  },
+  {
+    "index": 65,
+    "chId": "784",
+    "name": "Alkass Four",
+    "category": "Al Kass",
+    "icon": "/logos/alkass.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-784.php"
+  },
+  {
+    "index": 66,
+    "chId": "597",
+    "name": "beIN SPORTS MAX AR",
+    "category": "beIN Sports",
+    "icon": "/logos/bein-sports-1.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-597.php"
+  },
+  {
+    "index": 67,
+    "chId": "230",
+    "name": "DAZN 1 UK",
+    "category": "Sports",
+    "icon": "/logos/dazn-1-es.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-230.php"
+  },
+  {
+    "index": 68,
+    "chId": "445",
+    "name": "DAZN 1 Spain",
+    "category": "Sports",
+    "icon": "/logos/dazn-1-es.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-445.php"
+  },
+  {
+    "index": 69,
+    "chId": "446",
+    "name": "DAZN 2 Spain",
+    "category": "Sports",
+    "icon": "/logos/dazn-2-es.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-446.php"
+  },
+  {
+    "index": 70,
+    "chId": "447",
+    "name": "DAZN 3 Spain",
+    "category": "Sports",
+    "icon": "/logos/dazn-1-es.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-447.php"
+  },
+  {
+    "index": 71,
+    "chId": "537",
+    "name": "DAZN F1 ES",
+    "category": "Sports",
+    "icon": "/logos/dazn-f1-es.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-537.php"
+  },
+  {
+    "index": 72,
+    "chId": "538",
+    "name": "DAZN LaLiga",
+    "category": "Sports",
+    "icon": "/logos/dazn-laliga-es.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-538.php"
+  },
+  {
+    "index": 73,
+    "chId": "426",
+    "name": "DAZN 1 Bar DE",
+    "category": "Sports",
+    "icon": "/logos/dazn-1-es.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-426.php"
+  },
+  {
+    "index": 74,
+    "chId": "427",
+    "name": "DAZN 2 Bar DE",
+    "category": "Sports",
+    "icon": "/logos/dazn-2-es.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-427.php"
+  },
+  {
+    "index": 75,
+    "chId": "130",
+    "name": "Sky sports Premier League",
+    "category": "Sky Sports",
+    "icon": "/logos/sky-sports-premier-league-uk.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-130.php"
+  },
+  {
+    "index": 76,
+    "chId": "366",
+    "name": "Sky Sports News UK",
+    "category": "Sky Sports",
+    "icon": "/logos/sky-sports-main-event-uk.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-366.php"
+  },
+  {
+    "index": 77,
+    "chId": "449",
+    "name": "Sky Sports MIX UK",
+    "category": "Sky Sports",
+    "icon": "/logos/sky-sport-mix-de.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-449.php"
+  },
+  {
+    "index": 78,
+    "chId": "461",
+    "name": "Sky Sport UNO Italy",
+    "category": "Sky Sports",
+    "icon": "/logos/sky-sport-uno-it.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-461.php"
+  },
+  {
+    "index": 79,
+    "chId": "557",
+    "name": "Sky Sport Mix DE",
+    "category": "Sky Sports",
+    "icon": "/logos/sky-sport-mix-de.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-557.php"
+  },
+  {
+    "index": 80,
+    "chId": "559",
+    "name": "Sky Sport Austria 1 HD",
+    "category": "Sky Sports",
+    "icon": "/logos/sky-sport-austria-1-at.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-559.php"
+  },
+  {
+    "index": 81,
+    "chId": "122",
+    "name": "Canal+ Sport France",
+    "category": "Sports",
+    "icon": "/logos/canal-plus-sport-fr.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-122.php"
+  },
+  {
+    "index": 82,
+    "chId": "463",
+    "name": "Canal+ Foot France",
+    "category": "Entertainment",
+    "icon": "/logos/canal-plus-foot-fr.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-463.php"
+  },
+  {
+    "index": 83,
+    "chId": "486",
+    "name": "Canal+ Sport 1 Afrique",
+    "category": "Sports",
+    "icon": "/logos/canal-plus-sport-5-afrique-fr.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-486.php"
+  },
+  {
+    "index": 84,
+    "chId": "414",
+    "name": "SuperSport Premier league",
+    "category": "Sports",
+    "icon": "/logos/supersport-premier-league-za.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-414.php"
+  },
+  {
+    "index": 85,
+    "chId": "415",
+    "name": "SuperSport LaLiga",
+    "category": "Sports",
+    "icon": "/logos/supersport-za.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-415.php"
+  },
+  {
+    "index": 86,
+    "chId": "412",
+    "name": "SuperSport Grandstand",
+    "category": "Sports",
+    "icon": "/logos/supersport-za.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-412.php"
+  },
+  {
+    "index": 87,
+    "chId": "420",
+    "name": "SuperSport Action",
+    "category": "Sports",
+    "icon": "/logos/supersport-za.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-420.php"
+  },
+  {
+    "index": 88,
+    "chId": "134",
+    "name": "Arena Sport 1 Premium",
+    "category": "Sports",
+    "icon": "/logos/arena-sport-1.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-134.php"
+  },
+  {
+    "index": 89,
+    "chId": "135",
+    "name": "Arena Sport 2 Premium",
+    "category": "Sports",
+    "icon": "/logos/arena-sport-2.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-135.php"
+  },
+  {
+    "index": 90,
+    "chId": "139",
+    "name": "Arena Sport 3 Premium",
+    "category": "Sports",
+    "icon": "/logos/arena-sport-3.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-139.php"
+  },
+  {
+    "index": 91,
+    "chId": "111",
+    "name": "TSN1",
+    "category": "Sports",
+    "icon": "/logos/tsn-1-ca.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-111.php"
+  },
+  {
+    "index": 92,
+    "chId": "410",
+    "name": "Sportsnet World",
+    "category": "Sports",
+    "icon": "/logos/sportsnet-world-ca.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-410.php"
+  },
+  {
+    "index": 93,
+    "chId": "393",
+    "name": "Ziggo Sport NL",
+    "category": "Sports",
+    "icon": "/logos/ziggo-sport-2-nl.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-393.php"
+  },
+  {
+    "index": 94,
+    "chId": "398",
+    "name": "Ziggo Sport 2 NL",
+    "category": "Sports",
+    "icon": "/logos/ziggo-sport-2-nl.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-398.php"
+  },
+  {
+    "index": 95,
+    "chId": "435",
+    "name": "Movistar Liga de Campeones",
+    "category": "Entertainment",
+    "icon": "/logos/laliga-movistar.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-435.php"
+  },
+  {
+    "index": 96,
+    "chId": "388",
+    "name": "TNT Sports Argentina",
+    "category": "Sports",
+    "icon": "/logos/tnt-sports-ar.png",
+    "iframeUrl": "https://thedaddy.li/stream/stream-388.php"
+  }
+]
